@@ -1,4 +1,4 @@
-# youtube-clip-automation
+# fictional
 YouTube切り抜き動画の自動生成ツール
 
 ## 概要
@@ -240,7 +240,7 @@ E1-1, I1-1, A1-5 のカウンター更新時刻6箇所と、I2-1 の行頭メモ
 ## 使用例、コード解説
 詳細は以下の記事に記載しています。
 
-[https://diary-039.com/entry/2024/02/20/youtube-clip-automation](https://diary-039.com/entry/2024/02/20/youtube-clip-automation)
+[https://diary-039.com/entry/2024/02/20/fictional](https://diary-039.com/entry/2024/02/20/fictional)
 
 ## 更新履歴
 
